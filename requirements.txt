@@ -1,0 +1,4 @@
+streamlit>=1.32.0
+openai-whisper>=20231117
+python-docx>=1.1.0
+ffmpeg-python>=0.2.0
